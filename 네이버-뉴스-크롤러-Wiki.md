@@ -1,7 +1,7 @@
 # url crawler
 - 네이버 검색 결과의 뉴스 url 수집
 - 날짜 범위 지정 가능
-- crawl_url()
+- 실행 함수 : crawl_url()
 
 ### crawl_url() 설정값
 - keyword : 검색어
@@ -22,7 +22,7 @@
 
 # text crawler
 - 뉴스 본문 text를 비롯한 뉴스 기사의 정보를 수집 
-- crawl_text()
+- 실행 함수 : crawl_text()
 
 ### crawl_text() 설정값
 - keyword : 검색어
