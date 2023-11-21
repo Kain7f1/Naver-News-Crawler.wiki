@@ -4,7 +4,7 @@
 - 실행 함수 : crawl_url()
 
 ### crawl_url() 설정값
-- keyword : 검색어
+- search_keyword: 검색어
 - start_date : 날짜 범위 - 시작일 (YYYY-MM-DD 형식)
 - end_date : 날짜 범위 - 종료일 (YYYY-MM-DD 형식)
 
