@@ -40,7 +40,7 @@
 ### logs 파일 columns 
 - crawler_type : 크롤러 타입 (naver_news_text_crawler)
 - search_keyword : 검색어
-- text_count : 수집된 text 정보 개수
+- row_count : 수집된 정보 개수
 - error_count : 오류 발생한 row 개수
 - crawling_duration : 크롤링에 걸린 시간
 
