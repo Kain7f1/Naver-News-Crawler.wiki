@@ -19,6 +19,7 @@
 - row_count : 수집된 정보 개수
 - crawling_duration : 크롤링에 걸린 시간
 
+---
 
 # text crawler
 - 뉴스 본문 text를 비롯한 뉴스 기사의 정보를 수집 
@@ -39,7 +40,6 @@
 ### logs 파일 columns 
 - crawler_type : 크롤러 타입 (naver_news_text_craler)
 - search_keyword : 검색어
-- url_count : 입력받은 url 개수
 - text_count : 수집된 text 정보 개수
 - error_count : 오류 발생한 row 개수
 - crawling_duration : 크롤링에 걸린 시간
