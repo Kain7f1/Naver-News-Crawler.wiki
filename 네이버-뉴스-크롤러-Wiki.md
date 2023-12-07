@@ -47,5 +47,5 @@
 ### errors 파일 columns
 - crawler_type : 크롤러 타입 (naver_news_text_crawler)
 - created_date : 에러가 발생한 뉴스가 만들어진 날짜. 특정 날짜를 기점으로 html 형식이 바뀐 경우도 있기 때문에 수집한다.
-- error_message : 에러 메세지
+- error_info : traceback으로 가져온 에러 정보
 - url : 에러가 발생한 뉴스 url
