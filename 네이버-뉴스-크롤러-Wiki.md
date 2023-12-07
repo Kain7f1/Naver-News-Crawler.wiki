@@ -14,7 +14,7 @@
 - url : 뉴스 url
 
 ### logs 파일 columns 
-- crawler_type : 크롤러 타입 (naver_news_url_craler)
+- crawler_type : 크롤러 타입 (naver_news_url_crawler)
 - search_keyword : 검색어
 - row_count : 수집된 정보 개수
 - crawling_duration : 크롤링에 걸린 시간
@@ -38,14 +38,14 @@
 - url : 뉴스 url
 
 ### logs 파일 columns 
-- crawler_type : 크롤러 타입 (naver_news_text_craler)
+- crawler_type : 크롤러 타입 (naver_news_text_crawler)
 - search_keyword : 검색어
 - text_count : 수집된 text 정보 개수
 - error_count : 오류 발생한 row 개수
 - crawling_duration : 크롤링에 걸린 시간
 
 ### errors 파일 columns
-- crawler_type : 크롤러 타입 (naver_news_text_craler)
+- crawler_type : 크롤러 타입 (naver_news_text_crawler)
 - created_date : 에러가 발생한 뉴스가 만들어진 날짜. 특정 날짜를 기점으로 html 형식이 바뀐 경우도 있기 때문에 수집한다.
 - error_message : 에러 메세지
 - url : 에러가 발생한 뉴스 url
